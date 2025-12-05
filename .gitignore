@@ -1,0 +1,83 @@
+# =========================================
+# Python
+# =========================================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pdb
+*.pkl
+*.pickle
+
+# Byte-compiled
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+.env/
+.env.bak/
+.envrc
+
+# Build / distribution
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Logs
+*.log
+
+# Jupyter
+.ipynb_checkpoints/
+
+# =========================================
+# OS-specific
+# =========================================
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Mac
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux
+*~
+
+# =========================================
+# IDE / Editor
+# =========================================
+# VS Code
+.vscode/
+.history/
+*.code-workspace
+
+# PyCharm / JetBrains
+.idea/
+*.iml
+
+# =========================================
+# Project-specific
+# =========================================
+# PDF/Docx test files
+resume-sample.pdf
+*.docx
+*.pdf
+
+# Cache
+.cache/
+__pycache__/
+
+# Test artifacts
+.coverage
+htmlcov/
+
+# =========================================
+# Secrets
+# =========================================
+# API Keys / Environment files
+.env
+*.env
+secrets.json
